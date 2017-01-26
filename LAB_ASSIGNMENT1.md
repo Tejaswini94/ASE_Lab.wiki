@@ -10,6 +10,7 @@
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/issues.PNG)
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/graph1.PNG)
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/graph2.PNG)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/graph3.PNG)
 
 3)Create Wiki page. Create a wiki page for your lab assignment through Github.
 
