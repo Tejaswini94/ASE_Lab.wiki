@@ -5,7 +5,8 @@
 **Chat Application Class Diagram**
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/class.PNG)
 2)Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
-https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/board.PNG
+![]https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/board.PNG
+![]https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/milestones.PNG
 
 3)Create Wiki page. Create a wiki page for your lab assignment through Github. 
 
