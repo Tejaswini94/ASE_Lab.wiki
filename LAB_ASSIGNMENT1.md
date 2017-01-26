@@ -9,6 +9,7 @@
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/milestones.PNG)
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/issues.PNG)
 
-3)Create Wiki page. Create a wiki page for your lab assignment through Github. 
+3)Create Wiki page. Create a wiki page for your lab assignment through Github.
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT1/Documentation/graph1.PNG)
 
 4)Create GitHub Account. Create a repository in remote Github. Clone it to a local machine.Create 2 (Source and Documentation) directories in local GitHub.
