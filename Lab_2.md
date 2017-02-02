@@ -14,4 +14,21 @@ the weather details for both the places.Location should autocomplete feature for
 
 ### Wireframes
 **page1**
-![]
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/wireframes/Capture1.PNG)
+**page2**
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/wireframes/Capture2.PNG)
+**page3**
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/wireframes/Capture3.PNG)
+### Screenshots
+**Login Page & Register page & Direction Page**
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(1).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(2).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(3).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(4).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(5).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(10).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(6).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(7).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(8).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT2/Documentation/Screenshot%20(9).png)
+
