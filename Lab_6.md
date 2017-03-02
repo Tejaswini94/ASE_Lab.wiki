@@ -8,4 +8,21 @@ Answer:
 
 Application for smart watch is developed using uClassify API. If a text is given as input the percentage of type of mood present in the text is given as output.
 
+## Android Wear
+
+** TextTonality to classify text**
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/Screenshot_1488408857.png)
+
+classified text as shown below
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/Screenshot_1488408874.png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/Screenshot_1488408896.png)
+
+## Google cardboard
+**VR Application**
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0154.JPG)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0156.JPG)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0157.JPG)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0160.JPG)
 
