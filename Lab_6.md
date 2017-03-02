@@ -33,8 +33,11 @@ Headtracking: video moving along head position . so we found a cube
 
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0156.JPG)
 
-UserInput handling: When user touch the cube it turn into yellow cube
+UserInput handling: When user touch the yellow cube it disappears
 
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0157.JPG)
 
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0154.JPG)
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/Screenshot_2017-03-01-19-53-47-908%20(1).jpeg)
+
