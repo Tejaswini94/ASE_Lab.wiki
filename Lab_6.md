@@ -15,14 +15,25 @@ Application for smart watch is developed using uClassify API. If a text is given
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/Screenshot_1488408857.png)
 
 classified text as shown below
+
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/Screenshot_1488408874.png)
+
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/Screenshot_1488408896.png)
 
 ## Google cardboard
 **VR Application**
 
+360 TreasureHunt video
+
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0154.JPG)
+
+Headtracking: video moving along head position . so we found a cube
+
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0156.JPG)
+
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0157.JPG)
+
+UserInput handling: When user touch the cube it turn into yellow cube
+
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT6/Documentation/IMG_0160.JPG)
 
