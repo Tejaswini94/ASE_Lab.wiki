@@ -11,4 +11,33 @@
 
 4.Write at least 3 unit test cases related to your application.
 
-Finding Restaurants for given place and food and also finding reviews for restuarents
+Finding Restaurants for given place and food and also finding reviews for restaurants
+
+LOGIN and Registration button page
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot%20(13).png)
+
+Login page 
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot%20(10).png)
+
+Registration Page
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot%20(12).png)
+
+Home page 
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot%20(6).png)
+
+Getting Restaurants list for given place and food item
+
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot%20(7).png)
+
+Getting reviews On clicking the restaurants in restaurants list 
+
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot%20(8).png)
+
+## Andriod studio
+
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot_2017-03-08-20-09-08-924.jpeg)
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot_2017-03-08-20-09-31-880.jpeg)
+!(https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot_2017-03-08-20-09-42-057.jpeg)
+
+
