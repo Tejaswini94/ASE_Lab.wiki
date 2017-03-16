@@ -40,4 +40,13 @@ Getting reviews On clicking the restaurants in restaurants list
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot_2017-03-08-20-09-31-880.jpeg)
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/LAB_ASSIGNMENT7/Documentation/Screenshot_2017-03-08-20-09-42-057.jpeg)
 
+## UNIT TESTING
+
+Test Case-> ** Description** ->	Expected Outcome -> Result
+
+1.Successful User Authentication-> The user should login with username and password-> Successful Login.-> Pass
+
+2.Unsuccessful User Authentication-> The user logs in with wrong username or password->Login unsuccessful with error- Invalid username or password ->	Pass
+
+3.Registration by new user -> Password & confirm password should match-> Error- Enter valid email addres -> Pass
 
