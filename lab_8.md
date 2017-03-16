@@ -6,6 +6,8 @@
 Use Yslow to analyse the performance of all your htmls
 Deploy your application to your android device
 
+Splash Screen Cardova and Device Motion & -Vibration Plugins are used in the Assignment
+
 ### Splash Screen
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/1.PNG)
 
@@ -16,11 +18,13 @@
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/3.PNG)
 
 ### Home Page
-![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/4.PNG)
-![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/5.PNG)
-![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/6.PNG)
-
 This page results resturants and their location in a given place and also results rating of restuarants
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/4.PNG)
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/5.PNG)
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/6.PNG)
 
 ### YSLOW for all Html Pages
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT8/Documentation/Screenshot%20(5).png)
