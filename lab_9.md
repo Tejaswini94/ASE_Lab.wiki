@@ -41,7 +41,7 @@ This application takes an image URL as an input and it returns tags related to t
 
 **JSON data extracted by running server**
 
-![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT9/Documentation/Screenshot%20(28).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT9/Documentation/Screenshot%20(29).png)
 
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT9/Documentation/Tags_retrieved.png)
 
