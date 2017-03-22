@@ -31,7 +31,7 @@ This application takes an image URL as an input and it returns tags related to t
 
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT9/Documentation/Screenshot%20(26).png)
 
-** Image URL as input for application**
+**Image URL as input for application**
 
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT9/Documentation/Screenshot%20(30).png)
 
