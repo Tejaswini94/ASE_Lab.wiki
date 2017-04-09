@@ -24,7 +24,7 @@ Mongo DB, Amazon AWS, WebStorm, HTML, NodeJS, CSS
 This application is mainly to perform CRUD operations in Mongo DB with REST Service. The application contains Login page where the Admin has to log in with valid details. After login list of students are fetched from Mongo DB and displayed on Home Screen. Admin can also add new student details. Apart from this admin can update the student details and can delete the existing student. This application is deployed in Amazon AWS.
 
 ### Login Page 
-
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(89).png)
 ### Register Page
 
 ### User Page
