@@ -26,17 +26,38 @@ This application is mainly to perform CRUD operations in Mongo DB with REST Serv
 ### Login Page 
 ![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(89).png)
 ### Register Page
-
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(90).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(91).png)
 ### User Page
-
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(93).png)
 ### Update details
-
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(95).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(94).png)
 ### Delete details
-
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(93).png)
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(92).png)
 ### update page
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(95).png
+
+### MongoDB
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(34).png)
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(33).png)
 
 ### Amazon web services
- 
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(35).png)
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(36).png)
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(37).png)
+
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(43).png)
+
 ### Deploying project
 
+![](https://github.com/Tejaswini94/ASE_Lab/blob/master/Lab_ASSIGNMENT10/Documentation/Screenshot%20(44).png)   
+
 ## URL
+http://sample-env-2.nxpympv9ky.us-west-2.elasticbeanstalk.com/
